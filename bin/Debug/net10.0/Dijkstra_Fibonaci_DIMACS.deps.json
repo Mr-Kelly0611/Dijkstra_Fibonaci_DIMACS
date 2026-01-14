@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Dijkstra_Fibonaci_DIMACS/1.0.0": {
+        "runtime": {
+          "Dijkstra_Fibonaci_DIMACS.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Dijkstra_Fibonaci_DIMACS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
